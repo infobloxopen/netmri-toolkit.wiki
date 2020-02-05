@@ -24,6 +24,6 @@ Scripts:
 
 ``-`` Scripting reduces the risk of errors being made during execution
 
-``-`` No fat fingering
+     ``-`` No fat fingering
 
-``-`` No instant mistakes
+     ``-`` No instant mistakes
